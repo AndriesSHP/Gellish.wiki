@@ -1,6 +1,6 @@
 Welcome to the Gellish wiki!
 # Formal Language as a basis  
 All source code for the project shall use the Gellish Formal Language definition as its basis.  
-This means that the formal Taxonomic Dictionary-Ontology and the Gellish Syntax, that defines the Expression Format is the basis of all code. For a definition of the expression syntax download the [Gellish Syntax](http://www.gellish.net/index.php/downloads/file/1-formal-english-syntax-and-contextual-facts.html).  
-Currently there are two language definitions available: Formal English and Formeel Nederlands (Formal Dutch).  
+The semantics of the language is defined in the Taxonomic Dictionary/Ontology, for English, and the 'Taxonomisch Woordenboek/Ontologie' for 'Formeel Nederlands' (Formal Dutch). The syntax of the language (the Gellish Expression Format) is defined in the document [Gellish Syntax](http://www.gellish.net/index.php/downloads/file/1-formal-english-syntax-and-contextual-facts.html). Thus the formal Taxonomic Dictionary/Ontology and the Gellish Syntax are the basis of all code. The current formal languages are Formal English and Formeel Nederlands (Formal Dutch). Models that are expressed in one formal language are machine translatable into any other defined language of the family. Translations for creating other formal languages of the family are invited.
 Proposals for enhancement of the language definitions are welcome.  
+Applications should start with importing a Taxonomic Dictionary/Ontology to enable interpreting or creating message files (collections of expressions) and queries in the formal language.
