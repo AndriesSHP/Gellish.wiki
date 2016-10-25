@@ -1,17 +1,20 @@
-The Taxonomic Dictionary-Ontology ('the dictionary' for short), which defines the Formal English concepts, vocabulary and possible expressions, is documented in a number of tables conform the Gellish Expression Format. A representative subset of the dictionary is available for development and testing purposes as TSV (Tab separated variables) files in this project. The full dictionary can be licensed via [the Gellish website](www.gellish.net).  
+The Taxonomic Dictionary-Ontology ('the dictionary' for short) defines the Formal English concepts, vocabulary and possible expressions. It is documented in a number of tables conform the Gellish Expression Format. A representative subset of the dictionary is available for development and testing purposes as TSV (Tab separated variables) files in this project. The full dictionary can be licensed via [the Gellish website](www.gellish.net).  
 ## Sections of the dictionary
-The dictionary is subdivided in a number of sections in a hierarchical way. The top of the subtype-supertype hierarchy is called the basic ontology. It defines the standard kinds of relations, of which the phrases that represent binary relations can be used to make expressions. The basic ontology also defines for each kind of binary relation which two kinds of roles are required and for each kind of role which kind of role player can play a role of that kind in relations of the defined kinds.
+The dictionary is subdivided in a number of sections in a hierarchical way. The top of the subtype-supertype hierarchy is called the basic ontology. All other concepts are subtypes of the concepts in this basic ontology. The basic ontology defines the standard kinds of relations, of which the phrases that represent binary relations can be used to make expressions. The basic ontology also defines for each kind of binary relation which two kinds of roles are required and for each kind of role which kind of role player can play a role of that kind in relations of the defined kinds.
 All three kinds of concepts, kinds of relations, roles and role players, are arranged in a taxonomic hierarchy, which means that each concept has an explicit subtype-supertype relation with at least one supertype concept of which it is a specialization.  
-A collection of expressions that together specify what is by definition the case for a concept is called a 'definition model' for that concept.
-Other sections of the dictionary are for example:  
-- Units of measure and currencies  
+A collection of expressions that together specify what is by definition the case for a concept is called a 'definition model' for that concept.  
+Sections of the dictionary are for example:  
+- The basic ontology   
 - Buildings, civil and furniture  
 - Mechanical, electrical and control equipment and their components  
+- Geographic objects and countries
 - Aspects, such as characteristics, properties and qualities  
-- Qualitative and quantitative aspects (standardized possible aspect values) 
+- Qualitative and quantitative aspects (standardized possible aspect values)  
 - Substances, such as fluids, solids, materials of construction   
+- Organizations, persons, biologic objects  
+- Occurrences, such as activities, processes and events
 - Information and documents, graphics and shapes  
-- Geographic objects
+- Units of measure and currencies  
 - etc.  
 
 An important section covers 'product type models' that specifies what is the case for product types, such as for catalogue items. Manufacturers and suppliers are invited to express the specifications of their product types as expressions in the system independent formal language.  
