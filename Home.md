@@ -6,12 +6,13 @@ The syntax of the language (the Gellish Expression Format) is defined in the doc
 Proposals for enhancement of the language definitions are welcome.  
 
 Applications should start with importing a Taxonomic Dictionary-Ontology to enable interpreting or creating message files (collections of expressions) and queries in the formal language.
-For example: Import the following test files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
+For example: The Communicator module starts with importing the following test files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
 - the basic ontology (core), which defines the possible kinds of relations,  
 - units of measure and currencies, which defines units such as mm, inch, $, EUR, etc.,  
-- definitions of concepts and their taxonomy, such as the test data about roads.   
+- definitions of concepts and their taxonomy, such as the dictionary data about roads.   
 
 Then the language definition is available for importing, verifying and interpreting knowledge models, requirements models and product models, such as:  
+- knowledge models about roads
 - the test model about a particular road network.  
 
-The example files are available for development and testing purposes.
+The example files are available for development and testing purposes, whereas they illustrate the Gellish Expression Format that is documented in the document 'Gellish Syntax and Contextual Facts'.
