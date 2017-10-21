@@ -1,4 +1,7 @@
 Welcome to the Gellish wiki!
+
+This Gellish Wiki is intended for software developers.
+A User Manual is (being) developed at [the Gellish website wiki](http://www.gellish.net/index.php/dokuwiki.html)
 # Formal Language as a basis  
 All source code for the project shall be developed in Python-3 and shall use as its basis the definition of Formal English or Formal Dutch (Formeel Nederlands) or any other variant of the family of Gellish Formal Languages.  
 The semantics of Formal English is defined in the Taxonomic Dictionary-Ontology, for English, and the 'Taxonomisch Woordenboek-Ontologie' for 'Formeel Nederlands' (Formal Dutch). 
