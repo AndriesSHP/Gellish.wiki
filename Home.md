@@ -1,4 +1,4 @@
-Welcome to the Gellish wiki!
+## Welcome to the Gellish wiki!
 
 This Gellish Wiki is intended for software developers.
 A User Manual is (being) developed at [the Gellish website wiki](http://www.gellish.net/index.php/dokuwiki.html)
