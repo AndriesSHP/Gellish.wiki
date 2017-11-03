@@ -1,0 +1,12 @@
+Reading files with Gellish Expressions is implemented in the Expression_list.py modules.
+### Interpretation of Gellish Expressions
+Conform the 'Gellish Syntax' specification, a Gellish files consists of three header lines that define a number of table columns, followed by a body with an unlimited number of tables rows (lines). Each row forms a Gellish expression.  
+The table columns are identified by integer number IDs. Blank IDs are allowed and are ignored or treated as comment.
+The columns in actual use depend on the application, therefore the number of columns may vary per file. The columns may be arranged in any sequence, because their IDs determine their interpretation.  
+### Rearrangement conform a reference table definition
+The freedom of appearance of columns in Gellish expressions requires that the columns of each input table are first rearranged conform a reference table that is defined in the Expr_Table_Def.py module.
+During that process several defaults are applied and checks are performed.
+### Bootstrapping
+For the interpretation of the base ontology section of the language definition (the Base Formal Language defining section) there is not yet a language definition available. Therefore, the prime semantics is provided in the definition of the kinds of relations that are specified in the Bootstrapping.py module. The (7) bootstrapping kinds of relations are themselves defined in the base ontology section in the same way as how the other kinds of relations are defined. The Bootstrapping.py module also includes identifiers of concepts that are defined in the base ontology section.
+### Building a semantic network database
+First of the base ontology in interpreted, then the scales, followed by other domain ontologies. Each rearranged expressions is interpreted, primarily in a way that is determined by the kind of (binary) relation that classifies the relation. If the left hand object and/or the right hand object UID is unknown then an object is created, its name is recorded, and in case it is a defining relation (classification, specialization or alias relation) then the various names in language and language community contexts and textual definitions are collected, whereas each related object is related to the other related object. The names in contexts are added to the dictionary of the network.
