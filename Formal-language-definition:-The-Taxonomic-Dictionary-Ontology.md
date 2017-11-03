@@ -4,7 +4,7 @@ The dictionary is subdivided in a number of sections in a hierarchical way. The 
 All three kinds of concepts, kinds of relations, roles and role players, are arranged in a taxonomic hierarchy, which means that each concept has an explicit subtype-supertype relation with at least one supertype concept of which it is a specialization.  
 A collection of expressions that together specify what is by definition the case for a concept is called a 'definition model' for that concept.  
 Sections of the dictionary are for example:  
-- The basic ontology   
+- The base ontology   
 - Buildings, civil and furniture  
 - Mechanical, electrical and control equipment and their components  
 - Geographic objects and countries
@@ -21,8 +21,8 @@ For product suppliers and their customers there is an important section that cov
 
 The language definition is intended to be used to verify the semantic correctness of the expressions in the ontology as well as the correctness of knowledge models, requirements models and product models as are described below.
  
-## Basic ontology  
-The basic ontology consists of a collection of expressions (in the Gellish Expression Format) that uses one of the 'bootstrapping' kinds of relations. Bootstrapping kinds of relations are the few kinds that need to be interpreted by software in order to enable interpreting the first imported file that defines the kinds of relations of the formal language. Those bootstrapping kinds of relations are in English:  
+## Base ontology  
+The base ontology consists of a collection of expressions (in the Gellish Expression Format) that uses one of the 'bootstrapping' kinds of relations. Bootstrapping kinds of relations are the few kinds that need to be interpreted by software in order to enable interpreting the first imported file that defines the kinds of relations of the formal language. Those bootstrapping kinds of relations are in English:  
 - 'is a kind of' or its synonym 'is a specialization of' (1146), which phrases specify subtype-supertype relations,
 - 'has by definition as first role a' (5944), which defines the kind of role of a first role player in a binary relation,  
 - 'has by definition as second role a' (5945), which defines the kind of role of a second role player in a binary relation,  
@@ -31,17 +31,17 @@ The basic ontology consists of a collection of expressions (in the Gellish Expre
 - 'is a synonym of' (1981), which specifies a synonym name for a concept,
 - 'is by definition a role of a' (5343), which specifies for a (first or second) kind of role which kind of role player is allowed to play such a role in a relation of the applicable kind.  
 
-For examples of the application see the basic ontology file.  
-Note: These bootstrapping kinds of relations are themselves defined in the basic ontology.  
+For examples of the application see the base ontology file.  
+Note: These bootstrapping kinds of relations are themselves defined in the base ontology.  
 
 All kinds of relations, kinds of roles and kinds of things (role players) are arranged in an explicit taxonomy (a subtype-supertype hierarchy). This means that kinds of roles for kinds of relations are inherited by subtype kinds of relations from their supertypes, until a new (subtype) kind of role is specified for a subtype kind of relation. 
 ## The Taxonomic Dictionary-Ontology
-The Taxonomic Dictionary-Ontology defines the concepts and vocabulary of the formal language. All concepts are and shall be defined as subtypes of their direct supertype(s). The basic ontology is itself the prime part of the dictionary. Thus all concepts are defined as being subtypes of the concepts that are defined in the basic ontology. This means that all concepts together form one taxonomic hierarchy, with the concept 'anything' on the top of the hierarchy.  
-The dictionary contains relations between concepts that are BY DEFINITION the case. This implies that not only subtype-supertype relations, but also other kinds of relations are applied in the taxonomic dictionary. These other kinds of relations cause that it is called a language defining ontology.
-## Knowledge and requirements libraries
-In addition to the dictionary, which specifies what is by definition the case for the concepts, organizations can develop knowledge libraries or they can license the Gellish library of knowledge models. Knowledge libraries contain specifications of _possibilities _for kinds of things. Thus they specify what CAN BE the case for the concepts about which knowledge is modeled. A library of knowledge models (which is a collection of knowledge expressions) is also called a knowledge base or a knowledge representing ontology.
-NOTE: knowledge models may only use concepts that are defined in the dictionary (or are added in a proper way).  
-Such knowledge models can be converted into a specification of requirement models that specify what SHALL BE the case in the context of a particular party or in the context of an applicable standard. 
+The Taxonomic Dictionary-Ontology defines the concepts and vocabulary of the formal language. All concepts are and shall be defined as subtypes of their direct supertype(s). The base ontology is itself the prime part of the dictionary. Thus all concepts are defined as being subtypes of the concepts that are defined in the base ontology. This means that all concepts together form one taxonomic hierarchy, with the concept 'anything' at the top of the hierarchy.  
+The dictionary contains relations between concepts that are BY DEFINITION the case. This implies that not only subtype-supertype relations, but also other kinds of relations are applied in the taxonomic dictionary. These other kinds of relations cause that the taxonomic dictionary is called a language defining ontology.
+## Knowledge and requirements models
+In addition to the dictionary, which specifies what is by definition the case for the concepts, organizations can develop knowledge libraries or they can license the Gellish library of knowledge models. Modeled knowledge specifies _possibilities _for _kinds of things. It specifies what CAN BE the case for the concepts about which knowledge is modeled. A library of knowledge models (which is a collection of knowledge expressions) is also called a knowledge library, a knowledge base or a knowledge representing ontology.
+NOTE: knowledge models may only use concepts that are defined in the taxonomic dictionary (or are added in a proper way).  
+Such modeled knowledge are similar to modeled specifications of requirements, which specify what SHALL BE the case in the context of a particular party or in the context of an applicable standard. 
 ## Product and process models
 Models of individual products, called 'product models' and/or 'process models' are models in which the expressions use kinds of relations that specify what is actually the case for individual things and occurrences and their aspects.
 Those individual things and aspects do not belong to the language defining dictionary, but they are added on an ad-hoc basis when those things and aspects are classified (through explicit classification relations) by kinds that are already defined in the dictionary. The names of such new individual things are freely chosen by the users of the formal language, whereas the software should allocate unique identifiers according to the conventions of the language. It is a convention in Formal English that names of concepts starts with a lower case character and that names on individual things start with an upper case character. Thus John 'is classified as a' man and also Pump-1 'is classified as a' pump.
