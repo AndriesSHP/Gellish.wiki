@@ -3,14 +3,19 @@ Welcome to the Gellish wiki!
 This Gellish Wiki is intended for software developers.
 A User Manual is (being) developed at [the Gellish website wiki](http://www.gellish.net/index.php/dokuwiki.html)
 # Formal Language as a basis  
-All source code for the project shall be developed in Python-3 and shall use as its basis the definition of Formal English or Formal Dutch (Formeel Nederlands) or any other variant of the family of Gellish Formal Languages.  
-The semantics of Formal English is defined in the Taxonomic Dictionary-Ontology, for English, and the 'Taxonomisch Woordenboek-Ontologie' for 'Formeel Nederlands' (Formal Dutch). 
-The syntax of the language (the Gellish Expression Format) is defined in the document [Gellish Syntax](http://www.gellish.net/index.php/downloads/file/1-formal-english-syntax-and-contextual-facts.html). Thus the formal Taxonomic Dictionary-Ontology and the Gellish Syntax are the basis of all code. Models that are expressed in one formal language are machine translatable into any other defined language of the family. Translations for creating other formal languages of the family are invited.
+All source code for the project shall be developed in Python-3 and shall use as its basis the definition of the Gellish family of formalized languages, including Formal English or Formal Dutch (Formeel Nederlands) or any other variant of the family of Gellish Formal Languages.
+### Semantics
+The semantics of the formalized languages is defined in the multi-lingual Taxonomic Dictionary-Ontology, that includes English, Dutch (the 'Taxonomisch Woordenboek-Ontologie' for 'Formeel Nederlands') and partial dictionaries of various other languages. Defined concepts are identified by language independent unique identifiers and can be denoted by multiple terms (names, abbreviations, synonyms and translation) in various languages and language communities.
+### Syntax  
+The syntax of the language (the Gellish Expression Format) is defined in the document [Gellish Syntax](http://www.gellish.net/index.php/downloads/file/1-formal-english-syntax-and-contextual-facts.html).
+### Taxonomic Dictionary-Ontology
+Thus the formal Taxonomic Dictionary-Ontology and the Gellish Syntax are the basis of all software code. Models of products and processes that are expressed in formal languages share the same language independent unique identifiers of concepts and use a common taxonomy and ontology. Thus models have a language independent structure and the concepts are denoted by multiple terms and synonyms in various languages. This enables that models that are expressed in a formal language are machine translatable into any other defined language of the family. Users of Gellish are invited to translate names of concepts in other formal languages of the family.
 Proposals for enhancement of the language definitions are welcome.  
-
-Applications should start with importing a Taxonomic Dictionary-Ontology to enable interpreting or creating message files (collections of expressions) and queries in the formal language.
-For example: The Communicator module starts with importing the following test files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
-- the basic ontology (core), which defines the possible kinds of relations,  
+## Application software
+Applications should start with importing the Taxonomic Dictionary-Ontology (at least its base section) to enable interpreting or creating messages (collections of expressions) and queries in the formal language.
+### The Gellish Communicator application
+For example: The Gellish Communicator module starts with importing the following data files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
+- the base ontology (core), which defines the possible kinds of relations,  
 - units of measure and currencies, which defines units such as mm, inch, $, EUR, etc.,  
 - definitions of concepts and their taxonomy, such as the dictionary data about roads.   
 
@@ -18,4 +23,4 @@ Then the language definition is available for importing, verifying and interpret
 - knowledge models about roads
 - the test model about a particular road network.  
 
-The example files are available for development and testing purposes, whereas they illustrate the Gellish Expression Format that is documented in the document 'Gellish Syntax and Contextual Facts'.
+The data files are available for development and testing purposes. The data are expressed in Gellish Formal English and thus they illustrate the application of (a subset of) the Gellish Expression Format that is documented in the document 'Gellish Syntax and Contextual Facts'. The data files provide a basis for a variety of applications. For more extensive applications, the full taxonomic dictionary-ontology can be licensed. 
