@@ -1,9 +1,18 @@
 ## Welcome to the Gellish wiki!
 
 This Gellish Wiki is intended for software developers.
-A User Manual is (being) developed at [the Gellish website wiki](http://www.gellish.net/index.php/dokuwiki.html)
+A User Manual for the application is (being) developed at [the Gellish website wiki](http://www.gellish.net/index.php/dokuwiki.html)
+### Purpose of the software
+The Gellish Communicator software has various purposes:
+* Demonstrate capabilities of applying Gellish formalized languages for universal data exchange and data integration.
+* Usage as an intelligent multi-lingual dictionary and model server.
+* Demonstrate application of logic.
+* Demonstrate power of reusable software due to usage of standardized concepts.
+* Being a source of software, such as universal database definitions, Gellish import and export tools, mappers for conversion to and from other data structures, generic user interfaces.
+* etc.
 # Formal Language as a basis  
-All source code for the project shall be developed in Python-3 and shall use as its basis the definition of the Gellish family of formalized languages, including Formal English or Formal Dutch (Formeel Nederlands) or any other variant of the family of Gellish Formal Languages.
+All source code for the project shall use as its basis the definition of the Gellish family of formalized languages, including Formal English or Formal Dutch (Formeel Nederlands) or any other variant of the family of Gellish Formal Languages.
+The source code shall be developed in Python-3.
 ### Semantics
 The semantics of the formalized languages is defined in the multi-lingual Taxonomic Dictionary-Ontology, that includes English, Dutch (the 'Taxonomisch Woordenboek-Ontologie' for 'Formeel Nederlands') and partial dictionaries of various other languages. Defined concepts are identified by language independent unique identifiers and can be denoted by multiple terms (names, abbreviations, synonyms and translation) in various languages and language communities.
 ### Syntax  
