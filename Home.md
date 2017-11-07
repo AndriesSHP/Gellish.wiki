@@ -8,7 +8,7 @@ The Gellish Communicator software has various intended purposes, roles and possi
 * Being an intelligent multi-lingual taxonomic dictionary and model server.
 * Demonstrator of application of logic reasoning in Gellish.
 * Demonstrator of re-usability of Gellish enabled software.
-* Becoming a reference implementation of the Gellish family of formalized languages.
+* Being a reference implementation of the Gellish family of formalized languages.
 * Being a source of software, such as universal database definitions, Gellish import and export tools, mappers for conversion to and from other data structures, generic user interfaces.
 
 # Formal Languages as a basis  
@@ -24,13 +24,14 @@ Proposals for enhancement of the language definitions are welcome.
 ## Application software
 Applications should start with importing the Taxonomic Dictionary-Ontology (at least its base section) to enable interpreting or creating messages (collections of expressions) and queries in the formal language.
 ### The Gellish Communicator application
-For example: The Gellish Communicator module starts with importing the following data files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
+The Gellish Communicator program starts executing the Communicator.py module. That module first imports the following data files that are a subset of the Taxonomic Dictionary-Ontology of Formal English:  
 - the base ontology (core), which defines the possible kinds of relations,  
 - units of measure and currencies, which defines units such as mm, inch, $, EUR, etc.,  
 - definitions of concepts and their taxonomy, such as the dictionary data about roads.   
 
+From these files, the software builds a object oriented database as a network of concepts, accompanied by a multi-lingual dictionary of terms in contexts.  
 Then the language definition is available for importing, verifying and interpreting knowledge models, requirements models and product models, such as:  
 - knowledge models about roads
 - the test model about a particular road network.  
 
-The data files are available for development and testing purposes. The data are expressed in Gellish Formal English and thus they illustrate the application of (a subset of) the Gellish Expression Format that is documented in the document 'Gellish Syntax and Contextual Facts'. The data files provide a basis for a variety of applications. For more extensive applications, the full taxonomic dictionary-ontology can be licensed. 
+The data files are available for development and testing purposes. The data are expressed in Gellish Formal English and thus they illustrate the application of (a subset of) the Gellish Expression Format that is documented in the document 'Gellish Syntax and Contextual Facts' (http://www.gellish.net/index.php/downloads/file/1-formal-english-syntax-and-contextual-facts.html). The data files provide a basis for a variety of applications. For more extensive applications, the full taxonomic dictionary-ontology can be licensed. 
