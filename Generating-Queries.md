@@ -1,0 +1,10 @@
+The Query module, in cooperation with the QueryWindow, is intended to generate queries as a collection of one or more Gellish expressions. The expressions can be exported as system independent Gellish Expression Format tables in some serialization, such as CSV or JSON. A query can also be imported or directly executed by the Communicator.      
+A specification of a question in Gellish is an expression that has as intention 'question' or 'query specification'.
+The semantics and syntax of a query is the same as for statements.  
+
+### Intelligent querying
+A key feature of Gellish is that a query for a kind will also search for the subtypes of the kind and all data about those subtypes. For this purpose the software uses the Gellish taxonomic dictionary of kinds. This also holds for subtypes of possibly specified kinds of relations and for possible criteria for kinds of parts or kinds of aspects.  
+The search results will also include all inherited data about the supertypes of the kind. Thus searching for 'three core cable' executes a search that finds all its subtypes, including manufacturer's models and their specifications, and it will find all aspects that are inherited from its supertypes, such as 'electrical cable'. Therefore the Communicator displays various views on the resulting model(s). It also provides a Gellish Expression Format tables output of the results, which can be exported and send to users or imported in application systems of users.  
+
+### Suppliers catalogue items
+For finding product types in supplier catalogues the Gellish Queries should be interpreted by the suppliers systems and their response can be either as Gellish expressions or in their own format. The Mapper software of the Communicator provides some guidance on building such Mappers for interfaces.  
